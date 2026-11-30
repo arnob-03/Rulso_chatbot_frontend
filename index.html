@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>কাস্টমার সাপোর্ট চ্যাটবট</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f2f5; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    .chat-container { width: 350px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); overflow: hidden; display: flex; flex-direction: column; height: 500px; }
+    .chat-header { background: #0084ff; color: white; padding: 15px; text-align: center; font-weight: bold; font-size: 16px; }
+    .chat-box { flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #ddd; }
+    .message { max-width: 80%; padding: 10px 14px; border-radius: 15px; font-size: 14px; line-height: 1.4; word-wrap: break-word; }
+    .user-message { background: #0084ff; color: white; align-self: flex-end; border-bottom-right-radius: 2px; }
+    .bot-message { background: #e4e6eb; color: #050505; align-self: flex-start; border-bottom-left-radius: 2px; }
+    .chat-input-area { display: flex; padding: 10px; background: #fff; }
+    .chat-input-area input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 20px; outline: none; font-size: 14px; }
+    .chat-input-area button { background: #0084ff; color: white; border: none; padding: 10px 15px; margin-left: 8px; border-radius: 20px; cursor: pointer; font-weight: bold; }
+    .chat-input-area button:hover { background: #006dd3; }
+  </style>
+</head>
+<body>
+
+  <div class="chat-container">
+    <div class="chat-header">সহায়তা কেন্দ্র</div>
+    <div class="chat-box" id="chat-box">
+      <div class="message bot-message">হ্যালো! আমি আপনাকে কীভাবে সাহায্য করতে পারি?</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="user-input" placeholder="এখানে কিছু লিখুন..." onkeypress="handleKeyPress(event)">
+      <button onclick="sendMessage()">পাঠান</button>
+    </div>
+  </div>
+
+  <script>
+    async function sendMessage() {
+      const inputField = document.getElementById('user-input');
+      const chatBox = document.getElementById('chat-box');
+      const message = inputField.value.trim();
+      
+      if (!message) return;
+
+      chatBox.innerHTML += `<div class="message user-message">${message}</div>`;
+      inputField.value = '';
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      const loadingId = 'loading-' + Date.now();
+      chatBox.innerHTML += `<div id="${loadingId}" class="message bot-message">টাইপ করছে...</div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      try {
+        //  <!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>কাস্টমার সাপোর্ট চ্যাটবট</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f2f5; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    .chat-container { width: 350px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); overflow: hidden; display: flex; flex-direction: column; height: 500px; }
+    .chat-header { background: #0084ff; color: white; padding: 15px; text-align: center; font-weight: bold; font-size: 16px; }
+    .chat-box { flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #ddd; }
+    .message { max-width: 80%; padding: 10px 14px; border-radius: 15px; font-size: 14px; line-height: 1.4; word-wrap: break-word; }
+    .user-message { background: #0084ff; color: white; align-self: flex-end; border-bottom-right-radius: 2px; }
+    .bot-message { background: #e4e6eb; color: #050505; align-self: flex-start; border-bottom-left-radius: 2px; }
+    .chat-input-area { display: flex; padding: 10px; background: #fff; }
+    .chat-input-area input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 20px; outline: none; font-size: 14px; }
+    .chat-input-area button { background: #0084ff; color: white; border: none; padding: 10px 15px; margin-left: 8px; border-radius: 20px; cursor: pointer; font-weight: bold; }
+    .chat-input-area button:hover { background: #006dd3; }
+  </style>
+</head>
+<body>
+
+  <div class="chat-container">
+    <div class="chat-header">সহায়তা কেন্দ্র</div>
+    <div class="chat-box" id="chat-box">
+      <div class="message bot-message">হ্যালো! আমি আপনাকে কীভাবে সাহায্য করতে পারি?</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="user-input" placeholder="এখানে কিছু লিখুন..." onkeypress="handleKeyPress(event)">
+      <button onclick="sendMessage()">পাঠান</button>
+    </div>
+  </div>
+
+  <script>
+    async function sendMessage() {
+      const inputField = document.getElementById('user-input');
+      const chatBox = document.getElementById('chat-box');
+      const message = inputField.value.trim();
+      
+      if (!message) return;
+
+      chatBox.innerHTML += `<div class="message user-message">${message}</div>`;
+      inputField.value = '';
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      const loadingId = 'loading-' + Date.now();
+      chatBox.innerHTML += `<div id="${loadingId}" class="message bot-message">টাইপ করছে...</div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      try {
+        //  https://ruslo-chatbot-project.onrender.com/chat
+        const backendUrl = 'https://ruslo-chatbot-project.onrender.com/chat';
+
+        const response = await fetch(backendUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: message })
+        });
+
+        const data = await response.json();
+        
+        document.getElementById(loadingId).remove();
+        chatBox.innerHTML += `<div class="message bot-message">${data.reply}</div>`;
+      } catch (error) {
+        document.getElementById(loadingId).remove();
+        chatBox.innerHTML += `<div class="message bot-message">দুঃখিত, কোনো সমস্যা হয়েছে। একটু পরে আবার চেষ্টা করুন।</div>`;
+      }
+
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function handleKeyPress(event) {
+      if (event.key === 'Enter') {
+        sendMessage();
+      }
+    }
+  </script>
+
+</body>
+</html>    /chat থাকবে)
+        const backendUrl = 'https://ruslo-chatbot-project.onrender.com/chat';
+
+        const response = await fetch(backendUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: message })
+        });
+
+        const data = await response.json();
+        
+        document.getElementById(loadingId).remove();
+        chatBox.innerHTML += `<div class="message bot-message">${data.reply}</div>`;
+      } catch (error) {
+        document.getElementById(loadingId).remove();
+        chatBox.innerHTML += `<div class="message bot-message">দুঃখিত, কোনো সমস্যা হয়েছে। একটু পরে আবার চেষ্টা করুন।</div>`;
+      }
+
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function handleKeyPress(event) {
+      if (event.key === 'Enter') {
+        sendMessage();
+      }
+    }
+  </script>
+
+</body>
+</html>
